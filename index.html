@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Train with purpose at FIYKIT. Explore strength training, group classes, personal coaching, and membership options built around your goals.">
+  <meta name="theme-color" content="#0b0b0d">
+  <title>FIYKIT — Your Fitness. Your Victory.</title>
+
+  <!-- Fonts and icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="top-bar">
+    <div class="top-left">
+      <a href="tel:+18001234567"><i class="fa-solid fa-phone" aria-hidden="true"></i> +1 (800) 123-4567</a>
+      <a href="mailto:info@fiykit.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> info@fiykit.com</a>
+    </div>
+    <div class="top-right" aria-label="Social media">
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+      <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+    </div>
+  </div>
+
+  <header class="header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#top" aria-label="FIYKIT home">FI<span>Y</span>KIT<span class="logo-period">.</span></a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a class="active" href="#top">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#trainers">Trainers</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#membership" class="btn btn-primary nav-cta">Join the gym <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero section-dark" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-grid container">
+        <div class="hero-copy" data-reveal="rise">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Your work. Your strength. Your victory.</p>
+          <h1 id="hero-title">BUILT BY<br><span>DISCIPLINE.</span><br>DEFINED BY YOU.</h1>
+          <p class="hero-desc">Train with purpose, build lasting strength, and become more capable every day. Your next chapter starts with one decision.</p>
+          <div class="hero-actions">
+            <a href="#membership" class="btn btn-primary">Start your journey <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a href="#programs" class="btn btn-ghost"><i class="fa-regular fa-circle-play" aria-hidden="true"></i> Explore programs</a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-number"><strong>01</strong><span>Show up</span></div>
+            <div class="proof-divider" aria-hidden="true"></div>
+            <div class="proof-number"><strong>02</strong><span>Put in the work</span></div>
+            <div class="proof-divider" aria-hidden="true"></div>
+            <div class="proof-number"><strong>03</strong><span>Keep growing</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal="zoom">
+          <!-- IMAGE PLACEHOLDER:
+               Pinterest search: "cinematic athlete lifting weights dark gym red lighting"
+               Choose a high-resolution, dramatic gym photo. -->
+          <img class="hero-photo" src="img/liftiing weights 3.jpg" alt="Athlete training with weights in a gym" fetchpriority="high">
+          <div class="hero-image-shade" aria-hidden="true"></div>
+          <div class="hero-stamp"><span>TRAIN</span><strong>HARD.</strong><span>LIVE STRONG.</span></div>
+          <div class="hero-caption"><span class="caption-dot"></span><span>NO SHORTCUTS. JUST PROGRESS.</span></div>
+        </div>
+      </div>
+
+      <div class="hero-bottom container">
+        <span>STRENGTH <b>×</b> FOCUS <b>×</b> CONSISTENCY</span>
+        <a href="#about" class="scroll-cue">SCROLL TO EXPLORE <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <!-- BMI CALCULATOR -->
+    <section class="bmi-wrap container" aria-labelledby="bmi-title" data-reveal="rise">
+      <div class="bmi-intro">
+        <span class="eyebrow eyebrow-red">KNOW YOUR NUMBERS</span>
+        <h2 id="bmi-title">A STARTING POINT.<br><span>NOT YOUR WHOLE STORY.</span></h2>
+        <p>Calculate your adult Body Mass Index (BMI) as one general screening measure. It doesn't diagnose health or measure fitness on its own.</p>
+      </div>
+
+      <form class="bmi-form" id="bmiForm">
+        <label>Weight <span>(kg)</span>
+          <input type="number" id="weight" name="weight" placeholder="e.g. 75" min="20" max="500" step="0.1" required>
+        </label>
+        <label>Height <span>(cm)</span>
+          <input type="number" id="height" name="height" placeholder="e.g. 175" min="100" max="250" step="0.1" required>
+        </label>
+        <label>Age <span>(years)</span>
+          <input type="number" id="age" name="age" placeholder="e.g. 25" min="18" max="120" required>
+        </label>
+        <button class="btn btn-primary bmi-button" type="submit">Calculate BMI <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+        <p class="bmi-result" id="bmiResult" role="status" aria-live="polite"></p>
+        <p class="bmi-note">For adults 18+. BMI is a screening tool, not a medical diagnosis. Speak with a qualified healthcare professional for personal advice.</p>
+      </form>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section-light section-pad" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-visual" data-reveal="left">
+          <!-- IMAGE PLACEHOLDER:
+               Pinterest search: "premium industrial gym interior free weights" -->
+          <img src="img/background gym.jpg" alt="Training space and gym equipment" loading="lazy">
+          <div class="about-image-label"><span>01 / OUR MINDSET</span><strong>PROGRESS OVER PERFECTION.</strong></div>
+          <div class="about-side-mark" aria-hidden="true">FIYKIT</div>
+        </div>
+
+        <div class="about-copy" data-reveal="right">
+          <p class="eyebrow eyebrow-red">MORE THAN A GYM</p>
+          <h2 class="section-title" id="about-title">MAKE YOUR<br><span>STRONGER SELF</span><br>A PRIORITY.</h2>
+          <p class="lead">Real progress is built one session, one decision, and one day at a time.</p>
+          <p>FIYKIT is designed around purposeful training, supportive coaching, and a welcoming environment for people at different stages of their fitness journey. Whether you're building a foundation or refining your performance, start where you are and keep moving forward.</p>
+
+          <ul class="check-list">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Training options for different experience levels</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Clear goals and progress-focused routines</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> A community that values consistency</li>
+          </ul>
+
+          <a href="#programs" class="text-link">Discover our approach <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIYKIT METHOD -->
+    <section class="values section-dark section-pad" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section-heading center-heading" data-reveal="rise">
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE FIYKIT METHOD</p>
+          <h2 class="section-title" id="values-title">SMALL STEPS. <span>STRONG HABITS.</span></h2>
+          <p>Build a routine you can return to, even on the days motivation feels far away.</p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card" data-reveal="rise">
+            <div class="process-number">01</div>
+            <div class="process-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></div>
+            <h3>Set your direction</h3>
+            <p>Choose a realistic goal and a plan that fits your starting point, schedule, and needs.</p>
+          </article>
+
+          <article class="process-card" data-reveal="rise" data-delay="100">
+            <div class="process-number">02</div>
+            <div class="process-icon"><i class="fa-solid fa-dumbbell" aria-hidden="true"></i></div>
+            <h3>Train with purpose</h3>
+            <p>Practice good technique, build consistency, and ask for coaching when you need it.</p>
+          </article>
+
+          <article class="process-card" data-reveal="rise" data-delay="200">
+            <div class="process-number">03</div>
+            <div class="process-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+            <h3>Track your progress</h3>
+            <p>Notice the improvements you make over time and adjust your routine as you grow.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section class="programs section-light section-pad" id="programs" aria-labelledby="programs-title">
+      <div class="container">
+        <div class="section-heading split-heading" data-reveal="rise">
+          <div>
+            <p class="eyebrow eyebrow-red">FIND YOUR FOCUS</p>
+            <h2 class="section-title" id="programs-title">TRAIN FOR <span>WHAT MATTERS.</span></h2>
+          </div>
+          <p>Explore training options and choose the path that suits your goals. Ask our team which program is right for you.</p>
+        </div>
+
+        <div class="program-grid">
+          <article class="program-card" data-reveal="left">
+            <!-- IMAGE PLACEHOLDER:
+                 Pinterest search: "strength training barbell squat gym editorial photography" -->
+            <img src="img/lifiting weights 1.jpg" alt="Athlete training with a barbell" loading="lazy">
+            <div class="program-shade"></div>
+            <div class="program-index">01 / STRENGTH</div>
+            <div class="program-content">
+              <span>BUILD A FOUNDATION</span>
+              <h3>Strength training</h3>
+              <p>Build strength, improve technique, and develop confidence with resistance training.</p>
+              <a href="#contact" aria-label="Enquire about strength training">Explore program <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="program-card" data-reveal="rise" data-delay="100">
+            <!-- IMAGE PLACEHOLDER:
+                 Pinterest search: "athlete jogging treadmill modern gym cinematic" -->
+            <img src="img/gym fitness class 1.jpg" alt="Athlete doing cardio training" loading="lazy">
+            <div class="program-shade"></div>
+            <div class="program-index">02 / CONDITIONING</div>
+            <div class="program-content">
+              <span>MOVE WITH ENERGY</span>
+              <h3>Cardio & conditioning</h3>
+              <p>Work on stamina, cardiovascular fitness, and movement at your own pace.</p>
+              <a href="#contact" aria-label="Enquire about cardio and conditioning">Explore program <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="program-card" data-reveal="right" data-delay="180">
+            <!-- IMAGE PLACEHOLDER:
+                 Pinterest search: "personal trainer coaching client gym candid" -->
+            <img src="img/Personal Trainer Photo.jpg" alt="Personal trainer coaching a client" loading="lazy">
+            <div class="program-shade"></div>
+            <div class="program-index">03 / COACHING</div>
+            <div class="program-content">
+              <span>SUPPORT THAT FITS YOU</span>
+              <h3>Personal training</h3>
+              <p>Get individual guidance, technique feedback, and a plan tailored to your needs.</p>
+              <a href="#contact" aria-label="Enquire about personal training">Explore program <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASSES -->
+    <section class="classes section-dark section-pad" id="classes" aria-labelledby="classes-title">
+      <div class="container">
+        <div class="section-heading split-heading" data-reveal="rise">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> MOVE WITH A COMMUNITY</p>
+            <h2 class="section-title" id="classes-title">FIND YOUR <span>RHYTHM.</span></h2>
+          </div>
+          <p>Try a class, learn something new, and enjoy training alongside others. Schedule details below are sample content for this demo.</p>
+        </div>
+
+        <div class="class-grid">
+          <article class="class-card" data-reveal="tilt">
+            <!-- IMAGE PLACEHOLDER:
+                 Pinterest search: "group strength training class gym" -->
+            <div class="class-image">
+              <img src="img/gym fitness class 1.jpg" alt="Group strength training class" loading="lazy">
+              <span class="class-tag">STRENGTH</span>
+            </div>
+            <div class="class-info">
+              <div class="class-meta"><span><i class="fa-regular fa-clock" aria-hidden="true"></i> 45–60 min</span><span>All levels</span></div>
+              <h3>Strength foundations</h3>
+              <p>Learn core movement patterns and build a solid base.</p>
+              <a href="#contact">Ask about this class <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="class-card" data-reveal="tilt" data-delay="120">
+            <!-- IMAGE PLACEHOLDER:
+                 Pinterest search: "group fitness conditioning class training" -->
+            <div class="class-image">
+              <img src="img/gym fitness class 2.jpg" alt="People taking part in a fitness class" loading="lazy">
+              <span class="class-tag">CONDITIONING</span>
+            </div>
+            <div class="class-info">
+              <div class="class-meta"><span><i class="fa-regular fa-clock" aria-hidden="true"></i> 30–45 min</span><span>Adjustable pace</span></div>
+              <h3>Full-body conditioning</h3>
+              <p>A coached session focused on movement, stamina, and effort.</p>
+              <a href="#contact">Ask about this class <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="class-card" data-reveal="tilt" data-delay="240">
+            <!-- IMAGE PLACEHOLDER:
+                 Pinterest search: "fitness mobility stretching class studio" -->
+            <div class="class-image">
+              <img src="img/gym fitness class 3.jpg" alt="Participants stretching in a class" loading="lazy">
+              <span class="class-tag">MOBILITY</span>
+            </div>
+            <div class="class-info">
+              <div class="class-meta"><span><i class="fa-regular fa-clock" aria-hidden="true"></i> 30–45 min</span><span>Beginner friendly</span></div>
+              <h3>Mobility & recovery</h3>
+              <p>Make time for controlled movement, flexibility, and recovery.</p>
+              <a href="#contact">Ask about this class <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <p class="demo-disclaimer">Demo note: replace sample class names and times with the gym's confirmed schedule before publishing.</p>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section class="trainers section-light section-pad" id="trainers" aria-labelledby="trainers-title">
+      <div class="container">
+        <div class="section-heading split-heading" data-reveal="rise">
+          <div>
+            <p class="eyebrow eyebrow-red">YOUR SUPPORT TEAM</p>
+            <h2 class="section-title" id="trainers-title">MEET YOUR <span>COACHES.</span></h2>
+          </div>
+          <p>Good coaching helps you train with confidence. Meet the people who can support your journey.</p>
+        </div>
+
+        <div class="trainer-grid">
+          <article class="trainer-card" data-reveal="left">
+            <!-- IMAGE PLACEHOLDER:
+                 Use a real trainer photo with permission.
+                 Pinterest search: "professional strength coach portrait gym" -->
+            <div class="trainer-photo">
+              <img src="img/Personal Trainer Photo.jpg" alt="Trainer profile placeholder" loading="lazy">
+              <span class="trainer-number">COACH / 01</span>
+            </div>
+            <div class="trainer-info">
+              <div><h3>Jordan Carter</h3><p>Strength & technique</p></div>
+              <a href="#contact" aria-label="Ask about Coach Jordan"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="trainer-card" data-reveal="rise" data-delay="120">
+            <!-- IMAGE PLACEHOLDER:
+                 Use a real trainer photo with permission.
+                 Pinterest search: "female fitness coach portrait gym" -->
+            <div class="trainer-photo">
+              <img src="img/girl working out.jpg" alt="Trainer profile placeholder" loading="lazy">
+              <span class="trainer-number">COACH / 02</span>
+            </div>
+            <div class="trainer-info">
+              <div><h3>Maya Brooks</h3><p>Conditioning & movement</p></div>
+              <a href="#contact" aria-label="Ask about Coach Maya"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="trainer-card" data-reveal="right" data-delay="240">
+            <!-- IMAGE PLACEHOLDER:
+                 Use a real trainer photo with permission.
+                 Pinterest search: "personal trainer coaching gym member" -->
+            <div class="trainer-photo">
+              <img src="img/training motivation.jpg" alt="Trainer profile placeholder" loading="lazy">
+              <span class="trainer-number">COACH / 03</span>
+            </div>
+            <div class="trainer-info">
+              <div><h3>Alex Morgan</h3><p>Personal coaching</p></div>
+              <a href="#contact" aria-label="Ask about Coach Alex"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+
+        <p class="demo-disclaimer">Demo note: trainer names and specialties above are placeholders. Replace them with verified staff information and qualifications.</p>
+      </div>
+    </section>
+
+    <!-- MEMBERSHIP -->
+    <section class="membership section-dark section-pad" id="membership" aria-labelledby="membership-title">
+      <div class="container">
+        <div class="section-heading center-heading" data-reveal="rise">
+          <p class="eyebrow"><span class="eyebrow-line"></span> MAKE YOUR MOVE</p>
+          <h2 class="section-title" id="membership-title">YOUR GOALS. <span>YOUR PLAN.</span></h2>
+          <p>Choose a starting point, then talk to our team about the option that fits you best.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="price-card" data-reveal="left">
+            <p class="plan-kicker">GET STARTED</p>
+            <h3>Essential</h3>
+            <p class="plan-desc">For building a consistent gym routine.</p>
+            <div class="price"><span>₦</span>XX,XXX <small>/ month</small></div>
+            <ul>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Gym floor access</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Standard equipment access</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Introductory orientation</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block" data-plan="Essential">Enquire about Essential</a>
+          </article>
+
+          <article class="price-card price-featured" data-reveal="rise" data-delay="100">
+            <span class="popular-badge">POPULAR OPTION</span>
+            <p class="plan-kicker">BUILD YOUR ROUTINE</p>
+            <h3>Plus</h3>
+            <p class="plan-desc">For members who want more variety.</p>
+            <div class="price"><span>₦</span>XX,XXX <small>/ month</small></div>
+            <ul>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Essential plan benefits</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Selected group classes</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Progress check-in</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block" data-plan="Plus">Enquire about Plus</a>
+          </article>
+
+          <article class="price-card" data-reveal="right" data-delay="200">
+            <p class="plan-kicker">PERSONAL SUPPORT</p>
+            <h3>Performance</h3>
+            <p class="plan-desc">For members seeking individual guidance.</p>
+            <div class="price"><span>₦</span>XX,XXX <small>/ month</small></div>
+            <ul>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Plus plan benefits</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Personal coaching consultation</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Goal review and guidance</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline btn-block" data-plan="Performance">Enquire about Performance</a>
+          </article>
+        </div>
+
+        <p class="demo-disclaimer">Pricing is intentionally left as a placeholder. Confirm real prices, inclusions, availability, and terms with the gym before launch.</p>
+      </div>
+    </section>
+
+    <!-- BRAND MESSAGE -->
+    <section class="testimonial section-light section-pad" aria-labelledby="testimonial-title">
+      <div class="container testimonial-grid">
+        <div class="testimonial-heading" data-reveal="left">
+          <p class="eyebrow eyebrow-red">THE JOURNEY IS PERSONAL</p>
+          <h2 class="section-title" id="testimonial-title">SHOW UP FOR<br><span>YOURSELF.</span></h2>
+          <p>Every member's goals are different. Build your own progress story with a routine that works for you.</p>
+          <div class="quote-mark" aria-hidden="true">“</div>
+        </div>
+
+        <div class="testimonial-panel" data-reveal="right">
+          <i class="fa-solid fa-quote-left quote-icon" aria-hidden="true"></i>
+          <blockquote>“The most important step is the one you take today. Keep showing up, keep learning, and give yourself room to grow.”</blockquote>
+          <p class="testimonial-credit">FIYKIT TRAINING PHILOSOPHY</p>
+          <p class="demo-disclaimer">This is brand messaging, not a customer testimonial. Replace with a genuine member quote only after receiving permission.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section-dark section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal="left">
+          <p class="eyebrow"><span class="eyebrow-line"></span> TAKE THE FIRST STEP</p>
+          <h2 class="section-title" id="contact-title">LET'S GET<br><span>YOU MOVING.</span></h2>
+          <p>Tell us a little about your goals and the team can help you explore the next step.</p>
+
+          <div class="contact-detail">
+            <span class="contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+            <div><small>CALL US</small><a href="tel:+18001234567">+1 (800) 123-4567</a></div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+            <div><small>EMAIL US</small><a href="mailto:info@fiykit.com">info@fiykit.com</a></div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+            <div><small>VISIT US</small><p>Replace with the gym's verified address</p></div>
+          </div>
+
+          <div class="hours-box">
+            <h3>OPENING HOURS</h3>
+            <p><span>Monday – Friday</span><strong>Confirm hours</strong></p>
+            <p><span>Saturday – Sunday</span><strong>Confirm hours</strong></p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-reveal="right">
+          <div class="form-heading">
+            <span>01 / YOUR ENQUIRY</span>
+            <h3>LET'S TALK FITNESS.</h3>
+            <p>Fill in the form and prepare an enquiry message.</p>
+          </div>
+
+          <div class="form-row">
+            <label for="fullName">Full name</label>
+            <input id="fullName" name="fullName" type="text" placeholder="Your name" autocomplete="name" required>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+
+          <div class="form-row">
+            <label for="phone">Phone number <span>(optional)</span></label>
+            <input id="phone" name="phone" type="tel" placeholder="Your phone number" autocomplete="tel">
+          </div>
+
+          <div class="form-row">
+            <label for="interest">What are you interested in?</label>
+            <select id="interest" name="interest" required>
+              <option value="">Choose an option</option>
+              <option>Gym membership</option>
+              <option>Strength training</option>
+              <option>Cardio & conditioning</option>
+              <option>Personal training</option>
+              <option>Classes</option>
+              <option>Other enquiry</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Your goals <span>(optional)</span></label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us what you'd like help with"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Prepare my enquiry <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          <p class="form-note">Demo form: this prepares an email draft on your device. It does not send or store your information automatically.</p>
+          <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">FI<span>Y</span>KIT<span class="logo-period">.</span></a>
+        <p>Train with purpose. Build better habits. Celebrate your progress.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <a href="#about">About FIYKIT</a>
+        <a href="#programs">Programs</a>
+        <a href="#classes">Classes</a>
+        <a href="#trainers">Trainers</a>
+      </div>
+
+      <div>
+        <h3>Get started</h3>
+        <a href="#membership">Membership</a>
+        <a href="#contact">Contact us</a>
+        <a href="#bmi-title">BMI calculator</a>
+      </div>
+
+      <div class="footer-contact">
+        <h3>Contact</h3>
+        <a href="tel:+18001234567">+1 (800) 123-4567</a>
+        <a href="mailto:info@fiykit.com">info@fiykit.com</a>
+        <p>Replace demo contact details before launch.</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> FIYKIT Fitness. All rights reserved.</p>
+      <a href="#top">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+</body>
+</html>
